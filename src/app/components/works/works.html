@@ -1,0 +1,38 @@
+<section class="projects-comic">
+  <div class="projects-header">
+    <h1>Mis Proyectos</h1>
+    <p>Cada uno es parte del multiverso del código, atrapado en mi telaraña creativa.</p>
+  </div>
+
+  <div class="projects-image">
+    <img src="assets/spiderman-projects.png" alt="Spider-Man sosteniendo proyectos en su telaraña" />
+  </div>
+
+  <div class="projects-grid">
+    <div class="project-card" *ngFor="let project of projectsList">
+      <div class="card-panel">
+        <div class="web-bg"></div>
+        <h3>{{ project.title }}</h3>
+        
+        <div class="project-description">
+          <p *ngIf="!project.edit">{{ project.description }}</p>
+          <div *ngIf="project.edit">
+            <textarea [(ngModel)]="project.description" rows="4"></textarea>
+            <div class="edit-actions">
+              <button class="comic-btn" (click)="saveProject(project)">Guardar</button>
+              <button class="comic-btn" (click)="toggleEdit(project)">Cancelar</button>
+            </div>
+          </div>
+          <button *ngIf="!project.edit" class="comic-btn" (click)="toggleEdit(project)">Editar</button>
+        </div>
+
+        <div class="links" *ngIf="project.links && project.links.length > 0">
+          <a *ngFor="let link of project.links"
+             [href]="link.url"
+             target="_blank"
+             class="comic-btn">{{ link.text }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

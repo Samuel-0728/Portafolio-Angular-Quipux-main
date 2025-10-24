@@ -1,0 +1,87 @@
+/* Archivo: landing-page.css */
+/* Rediseño: Spider-Man (estilo moderno y suave) */
+
+/* HERO SECTION */
+.hero-comic {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 10%;
+  background: linear-gradient(135deg, var(--spidey-light) 0%, var(--spidey-web) 100%);
+  color: var(--spidey-dark);
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(69, 123, 157, 0.1);
+}
+
+
+/* Telaraña estática */
+.hero-comic::before {
+content: "";
+position: absolute;
+inset: 0;
+background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'><g fill='none' stroke='%23000' stroke-opacity='0.2' stroke-width='2'><path d='M600 0 C650 120 750 180 900 240 M600 0 C550 120 450 180 300 240'/></g><g stroke='%23000' stroke-opacity='0.1' stroke-width='1'><path d='M600 800 C650 680 750 620 900 560 M600 800 C550 680 450 620 300 560'/></g></svg>");
+background-size: cover;
+background-position: center;
+opacity: 0.2;
+}
+
+
+.hero-content {
+  max-width: 50%;
+  z-index: 2;
+}
+
+.title {
+  font-family: var(--font-primary);
+  font-size: 2.5rem;
+  color: var(--spidey-red);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-family: var(--font-secondary);
+  font-size: 1.2rem;
+  color: var(--spidey-dark);
+  margin-top: 15px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.hero-buttons {
+  margin-top: 25px;
+  display: flex;
+  gap: 20px;
+}
+
+.btn-spidey {
+  display: inline-block;
+  text-decoration: none;
+  padding: 12px 24px;
+  background: var(--spidey-red);
+  color: var(--spidey-light);
+  font-family: var(--font-primary);
+  font-size: 1.1rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  border: 2px solid var(--spidey-red);
+}
+
+.btn-spidey:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(230, 57, 70, 0.2);
+  color: var(--spidey-light);
+}
+
+.btn-spidey-outline {
+  background: transparent;
+  color: var(--spidey-red);
+}
+
+.btn-spidey-outline:hover {
+  background: var(--spidey-red);
+  color: var(--spidey-light);
+}
+
+

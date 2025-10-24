@@ -1,0 +1,66 @@
+
+
+.footer-comic {
+  background: var(--spidey-dark);
+  color: var(--spidey-light);
+  text-align: center;
+  padding: 40px 20px;
+  position: relative;
+  box-shadow: 0 -4px 10px rgba(29, 53, 87, 0.1);
+  overflow: hidden;
+}
+
+
+.footer-comic::before {
+content: "";
+position: absolute;
+inset: 0;
+background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800' preserveAspectRatio='none'><g fill='none' stroke='%23000' stroke-opacity='0.18' stroke-width='2'><path d='M600 0 C650 120 750 180 900 240 M600 0 C550 120 450 180 300 240'/></g><g stroke='%23000' stroke-opacity='0.1' stroke-width='1'><path d='M600 800 C650 680 750 620 900 560 M600 800 C550 680 450 620 300 560'/></g></svg>");
+background-size: cover;
+background-position: center;
+opacity: 0.25;
+mix-blend-mode: soft-light;
+z-index: 0;
+}
+
+
+.footer-content {
+position: relative;
+z-index: 1;
+}
+
+
+.footer-title {
+  font-family: var(--font-primary);
+  font-size: 1.75rem;
+  color: var(--spidey-web);
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.footer-text {
+  font-family: var(--font-secondary);
+  font-size: 1rem;
+  color: var(--spidey-light);
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-icon {
+  font-size: 1.5rem;
+  color: var(--spidey-web);
+  transition: all 0.3s ease;
+  opacity: 0.8;
+}
+
+.footer-icon:hover {
+  color: var(--spidey-red);
+  transform: translateY(-2px);
+  opacity: 1;
+}

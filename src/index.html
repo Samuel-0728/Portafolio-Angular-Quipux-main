@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Portafolio Spider-Verse</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+
+    <style>
+      
+      body {
+        margin: 0;
+        font-family: 'Bangers', cursive;
+        background: linear-gradient(135deg, #c62828 0%, #0d47a1 100%);
+        color: #fff;
+        overflow-x: hidden;
+      }
+
+      
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'><g fill='none' stroke='%23ffffff' stroke-opacity='0.1' stroke-width='1'><path d='M600 0 C650 120 750 180 900 240 M600 0 C550 120 450 180 300 240'/><path d='M600 800 C650 680 750 620 900 560 M600 800 C550 680 450 620 300 560'/></g></svg>");
+        background-size: cover;
+        opacity: 0.3;
+        mix-blend-mode: soft-light;
+        z-index: -1;
+      }
+
+      app-root {
+        display: block;
+        min-height: 100vh;
+        box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+        border-radius: 8px;
+        background: rgba(0, 0, 0, 0.4);
+        margin: 0 auto;
+      }
+
+      /* Animación de aparición */
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(15px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      app-root {
+        animation: fadeIn 1s ease forwards;
+      }
+    </style>
+  </head>
+
+  <body>
+    <app-root></app-root>
+  </body>
+</html>

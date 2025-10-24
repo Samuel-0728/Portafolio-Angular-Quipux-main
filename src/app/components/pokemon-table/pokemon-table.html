@@ -1,0 +1,39 @@
+<!-- Archivo: pokemon-table.html -->
+<div class="pokemon-comic">
+<h1 class="pokemon-title">Pokémons</h1>
+
+
+<div class="input-comic">
+<label for="search">Buscar por nombre:</label>
+<input id="search" [(ngModel)]="searchTerm" name="searchTerm" type="text" placeholder="Ejemplo: pikachu" />
+
+
+<button type="button" (click)="buscarPokemons()" class="btn-comic btn-blue">Consultar información</button>
+
+
+<hr>
+
+
+<label for="limit">Límite:</label>
+<input id="limit" [(ngModel)]="limit" name="limit" type="number" />
+
+
+<label for="offset">Item inicial:</label>
+<input id="offset" [(ngModel)]="offset" name="offset" type="number" />
+
+
+<button (click)="buscarPokemons()" class="btn-comic btn-blue">Consultar información</button>
+</div>
+
+
+<div class="pokemon-grid" *ngIf="pokemons !== null">
+<div class="pokemon-card" *ngFor="let pokemon of pokemons">
+<img [src]="pokemon.image" [alt]="pokemon.name" />
+<h3>{{ pokemon.name | titlecase }}</h3>
+<p class="type">Tipo: {{ pokemon.type }}</p>
+</div>
+</div>
+
+
+<p *ngIf="pokemons === null">Acá va a estar la tabla de Pokémons consultados</p>
+</div>
